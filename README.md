@@ -1,16 +1,25 @@
-## Hi there 👋
+```python
+class MahmoudHussien:
+    def __init__(self):
+        self.name = "Mahmoud Hussien"
+        self.role = "Aspiring SOC Analyst"
+        self.location = "Egypt"
+        self.status = "IT Graduate | Focused on Defensive Security"
 
-<!--
-**0x-mahmoud-hussien/0x-mahmoud-hussien** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+    def skills(self):
+        return {
+            "Security_Operations": ["Log Analysis", "Traffic Analysis", "SIEM Concepts"],
+            "Technical_Proficiency": [
+                "Linux Command Line (Bash)",
+                "Windows PowerShell",
+                "Linux Systems Handling"
+            ],
+            "Programming": ["Python", "C++", "JavaScript"],
+            "Defensive_Tools": [
+                "Wireshark", "Snort", "Splunk", "Nmap", 
+                "TCPDump", "Sysinternals", "Suricata"
+            ]
+        }
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+    def platforms_i_solve(self):
+        return ["TryHackMe", "CyberDefenders", "Blue Team Labs Online"] ```
