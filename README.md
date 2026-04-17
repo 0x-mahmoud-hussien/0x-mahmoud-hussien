@@ -17,9 +17,9 @@ class MahmoudHussien:
             "Programming": ["Python", "C++", "JavaScript"],
             "Defensive_Tools": [
                 "Wireshark", "Snort", "Splunk", "Nmap", 
-                "TCPDump", "Sysinternals", "Suricata"
+                "TCPDump", "Suricata"
             ]
         }
 
     def platforms_i_solve(self):
-        return ["TryHackMe", "CyberDefenders", "Blue Team Labs Online"] ```
+        return ["TryHackMe", "CyberDefenders"] ```
